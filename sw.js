@@ -1,4 +1,4 @@
-const CACHE = 'a-compas-v2';
+const CACHE = 'a-compas-v3';
 
 const QR = 'https://cdn.jsdelivr.net/npm/jsqr@1.4.0/dist/jsQR.js';
 
